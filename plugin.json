@@ -1,0 +1,35 @@
+{
+  "id": "com.mrjeffagency.iptvplayer",
+  "name": "IPTV & Video Player",
+  "main": "main.js",
+  "version": "1.3.0",
+  "readme": "readme.md",
+  "icon": "icon.png",
+  "files": [
+    "vendor/hls.min.js",
+    "vendor/HLS-LICENSE"
+  ],
+  "minVersionCode": 1034,
+  "license": "MIT",
+  "price": 0,
+  "author": {
+    "name": "MrJeffAgency",
+    "github": "MrJeffAgency"
+  },
+  "changelogs": "changelog.md",
+  "keywords": [
+    "iptv",
+    "video",
+    "player",
+    "m3u8",
+    "stream",
+    "live",
+    "url",
+    "tv",
+    "embed",
+    "iframe",
+    "fullscreen",
+    "command"
+  ],
+  "repository": "https://github.com/MrJeffAgency/iptv-player"
+}
